@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796945158565,
+      "tag": "0000_crazy_wallflower",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796947200000,
+      "tag": "0001_add_quiz_wrong_questions",
+      "breakpoints": true
+    }
+  ]
+}
